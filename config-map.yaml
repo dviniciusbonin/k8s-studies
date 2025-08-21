@@ -1,0 +1,7 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: hello-world-config
+
+data:
+  MESSAGE: "Hello, World from POD k8s!"
