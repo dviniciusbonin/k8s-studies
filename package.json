@@ -1,0 +1,28 @@
+{
+  "name": "k8s",
+  "version": "1.0.0",
+  "description": "Application to study Kubernetes",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dviniciusbonin/k8s-studies.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/dviniciusbonin/k8s-studies/issues"
+  },
+  "homepage": "https://github.com/dviniciusbonin/k8s-studies#readme",
+  "dependencies": {
+    "dotenv": "^17.2.1",
+    "express": "^5.1.0",
+    "pino": "^9.9.0",
+    "pino-http": "^10.5.0",
+    "pino-pretty": "^13.1.1"
+  }
+}
